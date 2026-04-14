@@ -3,11 +3,11 @@ package modelo;
 abstract class mascota {
 
     String nombre;
-    int edad;
+    String arma;
 
-    public mascota(String nombre, int edad) {
+    public mascota(String nombre, String arma) {
         this.nombre = nombre;
-        this.edad = edad;
+        this.arma = arma;
     }
 
     public abstract void hacerSonido();

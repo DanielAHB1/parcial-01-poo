@@ -1,19 +1,23 @@
 package modelo;
 
 public class gato extends mascota implements Mostrable {
-    public gato (String nombre, int edad){
-        super(nombre, edad);
+    public gato (String nombre, String arma){
+        super(nombre, arma);
     }
 
     @Override
     public void mostrarInfo() {
-        System.out.println(nombre + ": Pleasure to meet you. I'm " + nombre + " head of the Curatorium of Secrets. " +
-                "\n" + "You may have heard a few rumors about me, but don't let that trouble you — fact or fiction, " +
-                "\n" + "I assure you it won't impact our collaboration.");
+        System.out.println("\n" + nombre + ": Well met. I am" + nombre + ", Patissiere Supreme and master of precision gastronomy. " +
+                "\n" + "As an esteemed guest of the divine, you deserve the finest cuisine Teyvat has to offer." +
+                "\n" + " I hope my work is to your satisfaction." +
+                "\n" + "If you have an interest in the culinary arts, allow me to introduce you to the wonderful world of haute cuisine." +
+                "\n" + " I just hope you're mentally prepared for the undertaking. I don't tolerate a quitter.");
+        System.out.println("\nArma: " + arma);
     }
+
 
     @Override
     public void hacerSonido() {
-        System.out.println("Miau Miau nigga ");
+        System.out.println("\nGoose on the loose!");
     }
 }
